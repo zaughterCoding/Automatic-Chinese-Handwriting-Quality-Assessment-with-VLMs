@@ -39,3 +39,8 @@ events.out.tfevents.*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Archives
+*.zip
+*.tgz
+*.tar.gz
