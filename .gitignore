@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+
+# Local archive of experiments and generated assets
+/archive/
+/artifacts/
+
+# Local models, adapters and datasets
+*.safetensors
+*.bin
+*.pth
+saved_lora/
+Qwen2.5-VL-7B-Instruct/
+model/
+data/
+*.zip
+
+# Generated experiment output
+outputs/
+output*/
+demo_output/
+fused_results/
+skeleton/
+/*.jpg
+/*.png
+/*_character_stats.json
+/*-assessment_results.json
+/*_results.json
+*.log
+events.out.tfevents.*
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

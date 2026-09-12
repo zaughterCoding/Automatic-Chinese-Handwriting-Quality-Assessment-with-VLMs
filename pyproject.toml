@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "automatic-chinese-handwriting-quality-assessment"
+version = "0.1.0"
+description = "Research toolkit for Chinese handwriting quality assessment with image processing and VLMs."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+vision = ["opencv-python>=4.8", "scikit-image>=0.21"]
+evaluation = ["rouge-chinese>=1.0"]
+gpu = [
+    "torch>=2.5",
+    "transformers>=4.51",
+    "accelerate>=1.1",
+    "peft>=0.14",
+    "datasets>=3.0",
+    "qwen-vl-utils>=0.0.8",
+    "bitsandbytes>=0.44",
+    "liger-kernel>=0.5",
+    "tensorboard>=2.17",
+]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

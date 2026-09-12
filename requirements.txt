@@ -1,0 +1,5 @@
+# Lightweight development environment for tests and local utilities.
+-e .[dev,vision,evaluation]
+
+# GPU training/inference extras are optional:
+#   python -m pip install -e .[gpu]
